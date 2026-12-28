@@ -654,23 +654,15 @@ Step 2: After completing ground capture, adjust the camera position to aim at th
 
 In this display:The red point cloud represents the part of the workpiece that has been segmented (cut away) by the ground plane.The green point cloud represents the retained part of the workpiece.The gray point cloud represents the original ground plane.The yellow point cloud represents the ground plane adjusted with the new parameters.
 
-If the verification result above does not meet expectations, you can adjust the ground segmentation parameters (by dragging the sliders or entering values in the text boxes). Click the "Ground Effect Verification" button at the bottom. The pop-up will then display the ground verification point cloud based on the new parameters, as shown below.
+If the verification result above does not meet expectations, you can adjust the ground segmentation parameters (by dragging the sliders or entering values in the text boxes), then click the "Capture" button. After capturing, click "View Segmented Point Cloud". The pop-up window will display the ground verification point cloud under the new parameters.
 
 Check whether the point cloud from this ground verification meets the requirements (the ground plane is approximately flush with the bottom of the workpiece, and the workpiece is fully retained). If it meets the requirements, the ground effect verification is complete. Simply close the "Ground Effect Verification" pop-up window. If it does not meet the requirements, repeat the above steps of adjusting parameters, capturing, and viewing the segmented point cloud until the requirements are satisfied.
 
 Model Reconstruction
 -------------------------------
-Move the robot to teach the shooting points (the shooting range of the points should cover the workpiece model), and create a model reconstruction program, as shown in the figure below.
+Move the robot to teach the shooting points (the shooting range of the points should cover the workpiece model), and create a model reconstruction program, as shown in the figure below.Click "Run Program" as shown in the figure. The robot will start moving, taking photos, and performing model reconstruction.
 
-.. figure:: quick_start/model_const.png
-	:align: center
-	:width: 3.5in
-
-	Model Reconstruction Program
-
-Click "Run Program" as shown in the figure below. The robot will start moving, taking photos, and performing model reconstruction.
-
-.. figure:: quick_start/model_const_start.png
+.. figure:: quick_start/nomodel_1.png
 	:align: center
 	:width: 3.5in
 
