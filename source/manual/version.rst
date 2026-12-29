@@ -1,27 +1,31 @@
 Version V3.1.0
 ===================
-Date: 2026-12-25
+Date: 2026-12-29
 
 .. toctree::
     :maxdepth: 5
 
 
-- Improved the AIRLab weld editing module.
-    Path: AIRLab Software Analysis -> Engineering Module Analysis -> Weld editing
+- Optimize the UI interaction of the Model Construction, Workpiece Positioning, and Fine Positioning modules in AIRLab
 
-    Description: Adding segmented, continuous, and taught weld seams previously involved different operation states, and the module had become difficult to maintain. All three types now go through preprocessing before they are added, and the operation state is consistent throughout weld addition. The simpler module hierarchy reduces the maintenance effort needed to support additional special weld seam types.
+    Path: AIRLab Software Analysis -> Engineering Module Analysis -> Model Construction
 
-- Added collision model completion to AIRLab.
-    Path: AIRLab Software Analysis -> Pop-Ups and Other Pages -> Collision Model Completion
+    Path: AIRLab Software Analysis -> Engineering Module Analysis -> Workpiece Positioning
 
-    Description: Camera-captured point clouds can now supplement parametric models, filling gaps in collision models for complex obstacle scenes. You can display the automatic ground model and adjust its height, size, and orientation to correct deviations immediately. Model parameters can now be adjusted with sliders. Models from different sources are managed in one place and can be shown or hidden individually.
+    Path: AIRLab Software Analysis -> Engineering Module Analysis -> Fine Positioning
 
-- Added SLAM-based reverse modeling for small workpieces and batch modeling for 2D-like workpieces.
-    Path: AIRLab Software Analysis -> Pop-Ups and Other Pages -> Welding Feature Parameter Settings
+    Description: To address the problem that similar vision functions have inconsistent entry points and inconsistent operation logic across modules, they are now unified and aligned to the operating specification of the Model Construction module. Capture calculation, vision parameter adjustment, and secondary recognition of historical data share the same entry points and the same workflow. Redundant entry points are removed, and repeated robot motions are reduced.
 
-    Description: The SLAM options in Welding Feature Parameter Settings now support small workpieces and 2D-like workpieces, expanding the range of workpieces that AIRLab can model.
+- Add a custom collision model function for the AIRLab robot system
 
-- Added guidance on adjusting camera capture parameters.
-    Path: Camera Capture Guide
+    Path: AIRLab Software Analysis -> Engineering Module Analysis  -> Import Module
 
-    Description: Covers camera measurement accuracy, capture recommendations for different materials, exposure time and gain ranges, and examples that pair workpiece photos with point clouds.
+    Description: To address the problem that extended axes, end welding torches, and cameras are only adaptable to fixed models and that collision models are tightly coupled to hardware, parametric geometric model generation for end tools and cameras is added. Collision models and mounting positions are automatically generated from the geometric parameters and the calibration coordinate system entered by the user, making the system compatible with welding torches of different specifications, multiple extended axis models, and cameras; the collision detection algorithm is decoupled from hardware, so that one algorithm serves multiple device combinations.
+
+- Add a stitching error feedback function to AIRLab
+
+    Path: AIRLab Software Analysis → Project Module Analysis → Model Construction
+    
+    Path: AIRLab Software Analysis → Project Module Analysis → Fine Positioning
+
+    Description: To address the problem that point cloud stitching quality is not visible and users cannot see stitching problems, point cloud stitching error feedback is added. After model construction or fine positioning is executed, stitching quality information is displayed, and an automatic error correction window is provided to help correct stitching errors.
