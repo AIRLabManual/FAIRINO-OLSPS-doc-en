@@ -3681,19 +3681,19 @@ The system statuses monitored by AIRLab vary with the selected mode. In the defa
 
 .. figure:: analysis/gantry_device_state_1.png
 	:align: center
-	:width: 5in
+	:width: 3.5in
 
 	System Status - Default Mode
 
 .. figure:: analysis/gantry_device_state_2.png
 	:align: center
-	:width: 5in
+	:width: 3.5in
 
 	System Status - Master Station Mode
 
 .. figure:: analysis/gantry_device_state_3.png
 	:align: center
-	:width: 5in
+	:width: 3.5in
 
 	System Status - Slave Station Mode
 
